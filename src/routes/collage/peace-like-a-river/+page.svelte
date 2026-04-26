@@ -33,13 +33,23 @@
     referred to my desire, sperm flowing over me like a river.
   </p>
 
+  <aside>Discipline of following desires, <em>always</em> 
+    <a href="https://archive.org/details/earthhouseholdte0000snyd">doing what you want to do</a>, is hardest. 
+    It presupposes self-knowledge of motives, a careful balance of free action and 
+    sense of where the cultural taboos lay—knowing whether a particular "desire" is 
+    instinctive, cultural, personal, a product of thought, contemplation, or the 
+    unconscious. Blake: if the doors of perception were cleansed, everything would 
+    appear to man as it is, infinite. For man has closed himself up, 'til all he sees 
+    is through narrow chinks of his caverns. Ah.
+  </aside>
+
   <figure>
-    <a href="https://www.youtube.com/watch?v=LpgLuPmF66g">
+    <a href="https://www.printedmatter.org/catalog/50543/">
       <enhanced:img
-        src="$lib/img/peace-like-a-river.jpg"
-        alt="A sepia-toned photograph of a waterfall."
+        src="$lib/img/picabia-erotic.webp"
+        alt="A drawing of a woman ecstatically holding a penis, which has a line coming out of it which swirls around a smaller woman."
       />
     </a>
-    <figcaption>Peace Like a River</figcaption>
+    <figcaption>Untitled erotic drawing</figcaption>
   </figure>
 </Section>
