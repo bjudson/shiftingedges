@@ -5,7 +5,7 @@
 
   import loiefuller from "$lib/img/loie-fuller.jpg";
 
-  const title = "ring-formed world";
+  const title = "circular world";
   const description = "Aroused by emptiness, you push a hand inside my jeans.";
 </script>
 
@@ -22,15 +22,12 @@
   </figure>
 
   <p>
-    I said that however cleverly he managed his paradoxes he would never make me
-    believe that there was <a href="/kleist-marionette.pdf"
-      >more grace in a jointed mechanical doll</a
-    > than there is in the structure of the human body.
-  </p>
-  <p>
-    He replied: “It is simply impossible for a human being to reach the grace of
-    the jointed doll. Only a god can duel with matter on this level, and it is
-    at this point that the two ends of the ring-formed world grasp each other.”
+      My reply was that, no matter how cleverly he might <a href="/archive/on-the-marionette-theatre">present his paradoxes</a>,
+      he would never make me believe a mechanical puppet can be more graceful
+      than a living human body. He countered this by saying that, where grace is
+      concerned, it is impossible for man to come anywhere near a puppet. Only a
+      god can equal inanimate matter in this respect. This is the point where
+      the two ends of the circular world meet.
   </p>
 
   <aside>
