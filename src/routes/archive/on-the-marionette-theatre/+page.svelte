@@ -17,7 +17,7 @@
       surprised to see him more than once at the marionette theatre which had
       been put up in the market-place to entertain the public with dramatic
       burlesques interspersed with song and dance. He assured me that the mute
-      gestures of these puppets gave him much satistaction and told me bluntly
+      gestures of these puppets gave him much satisfaction and told me bluntly
       that any dancer who wished to perfect his art could learn a lot from them.
     </p>
 
@@ -68,13 +68,13 @@
       operator. But, seen from another point of view, this line could be
       something very mysterious. It is nothing other than the path taken by the
       soul of the dancer. He doubted if this could be found unless the operator
-      can transpose himself into the centre of the gravity of the marionette. In
+      can transpose himself into the centre of gravity of the marionette. In
       other words, the operator dances.
     </p>
 
     <p>
       I said the operator's part in the business had been represented to me as
-      something which can be done entirely without feeling - rather like turning
+      something which can be done entirely without feeling – rather like turning
       the handle of a barrel-organ.
     </p>
 
@@ -102,7 +102,7 @@
     </p>
 
     <p>
-      'Have you heard', he asked, as I looked down in silence, 'of those
+      'Have you heard,' he asked, as I looked down in silence, 'of those
       artificial legs made by English craftsmen for people who have been
       unfortunate enough to lose their own limbs?'
     </p>
@@ -124,13 +124,13 @@
     </p>
 
     <p>
-      'And what', I asked, as he was looking down in some perplexity, 'are the
+      'And what,' I asked, as he was looking down in some perplexity, 'are the
       requirements you think of presenting to the ingenuity of this man?'
     </p>
 
     <p>
       'Nothing that isn't to be found in these puppets we see here,' he replied:
-      'proportion, flexibility, lightness ... but all to a higher degree. And
+      'proportion, flexibility, lightness... but all to a higher degree. And
       especially a more natural arrangement of the centres of gravity.'
     </p>
 
@@ -139,27 +139,28 @@
     </p>
 
     <p>
-      «The advantage? First of all a negative one, my friend: it would never be
+      'The advantage? First of all a negative one, my friend: it would never be
       guilty of affectation. For affectation is seen, as you know, when the
       soul, or moving force, appears at some point other than the centre of
       gravity of the movement. Because the operator controls with his wire or
-      thread only this centre, the attached limbs are just what they should be
-      ... lifeless, pure pendulums, governed only by the law of gravity. This is
-      an excellent quality. You'll look for it in vain in most of our dancers.
+      thread only this centre, the attached limbs are just what they should
+      be... lifeless, pure pendulums, governed only by the law of gravity. This
+      is an excellent quality. You'll look for it in vain in most of our
+      dancers.
     </p>
 
     <p>
-      'Just look at that girl who dances Daphne, he went on. 'Pursued by Apollo,
-      she turns to look at him. At this moment her soul seems to be in the small
-      of her back. As she bends she looks as if she's going to break, like a
-      naiad after the school of Bernini. Or take that young fellow who dances
-      Paris when he's standing among the three goddesses and offering the apple
-      to Venus. His soul is in fact located (and it's a frightful thing to see)
-      in his elbow.
+      'Just look at that girl who dances Daphne,' he went on. 'Pursued by
+      Apollo, she turns to look at him. At this moment her soul seems to be in
+      the small of her back. As she bends she looks as if she's going to break,
+      like a naiad after the school of Bernini. Or take that young fellow who
+      dances Paris when he's standing among the three goddesses and offering the
+      apple to Venus. His soul is in fact located (and it's a frightful thing to
+      see) in his elbow.
     </p>
 
     <p>
-      'Misconceptions like this are unavoidable, he said, 'now that we've eaten
+      'Misconceptions like this are unavoidable,' he said, 'now that we've eaten
       of the tree of knowledge. But Paradise is locked and bolted, and the
       cherubim stand behind us. We have to go on and make the journey round the
       world to see if it is perhaps open somewhere at the back.'
@@ -259,9 +260,9 @@
       increased his confusion. Nearly every thrust I made found its mark. At
       last his rapier flew into the corner of the room. As he picked it up he
       said, half in anger and half in jest, that he had met his master but that
-      there is a master tor everyone and everything and now he proposed to lead
-      me to mine. The brothers laughed loudly at this and shouted: 'Come on,
-      down to the shed!' They took me by the hand and led me outside to make the
+      there is a master for everyone and everything and now he proposed to lead
+      me to mine. The brothers laughed loudly at this and shouted: "Come on,
+      down to the shed!" They took me by the hand and led me outside to make the
       acquaintance of a bear which their father was rearing on the farm.
     </p>
 
@@ -270,7 +271,7 @@
       back against the post to which he was chained, his right paw raised ready
       for battle. He looked me straight in the eye. This was his fighting
       posture. I wasn't sure if I was dreaming, seeing such an opponent. They
-      urged me to attackiỊSee if you can hit him!' they shouted. As I had now
+      urged me to attack: "See if you can hit him!" they shouted. As I had now
       recovered somewhat from my astonishment I fell on him with my rapier. The
       bear made a slight movement with his paw and parried my thrust. I feinted,
       to deceive him. The bear did not move. I attacked again, this time with
@@ -288,8 +289,8 @@
     </p>
 
     <p>
-      'Absolutely,' I said with joyful approval. 'I'd believe it from a stranger,
-      it's so probable. Why shouldn't I believe you?'
+      'Absolutely,' I said with joyful approval. 'I'd believe it from a
+      stranger, it's so probable. Why shouldn't I believe you?'
     </p>
 
     <p>
@@ -319,9 +320,9 @@
 
     <p class="note">
       'Über das Marionettentheater' was first published in four instalments in
-      the daily journal Berliner Abendolätter in 1810. Translation by Idris
-      Parry, from Essays on Dolls, edited by Idris Parry (Harmondsworth:
-      Penguin, 1994).
+      the daily journal <em>Berliner Abendblätter</em> in 1810. Translation by
+      Idris Parry, from <em>Essays on Dolls</em>, edited by Idris Parry
+      (Harmondsworth: Penguin, 1994).
     </p>
   </article>
 
