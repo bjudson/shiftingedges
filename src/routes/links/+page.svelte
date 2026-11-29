@@ -18,9 +18,9 @@
 
     <ul>
       <li>
-        <a href="https://monoskop.org/">Monoskop</a>: Monoskop is an 
-        independent web-based educational resource and research platform 
-        for arts, culture and humanities founded in 2004.
+        <a href="https://monoskop.org/">Monoskop</a>: Monoskop is an independent
+        web-based educational resource and research platform for arts, culture
+        and humanities founded in 2004.
       </li>
 
       <li>
@@ -108,6 +108,14 @@
         structured system. Its organization, if one can call it that, is
         dictated more by expediency than design. Yet, its enduring popularity
         cannot merely be indicative of a general disregard for architecture.
+      </li>
+
+      <li>
+        <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+          >The bitter lesson</a
+        >: The biggest lesson that can be read from 70 years of AI research is
+        that general methods that leverage computation are ultimately the most
+        effective, and by a large margin.
       </li>
 
       <li>
