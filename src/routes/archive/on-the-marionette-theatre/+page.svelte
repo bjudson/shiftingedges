@@ -288,12 +288,12 @@
     </p>
 
     <p>
-      'Absolutely,' I said with joyful approval. T'd believe it from a stranger,
+      'Absolutely,' I said with joyful approval. 'I'd believe it from a stranger,
       it's so probable. Why shouldn't I believe you?'
     </p>
 
     <p>
-      'Now, my excellent friend, said my companion, 'you are in possession of
+      'Now, my excellent friend,' said my companion, 'you are in possession of
       all you need to know to follow my argument. We see that in the organic
       world, as thought grows dimmer and weaker, grace emerges more brilliantly
       and decisively. But just as a section drawn through two lines suddenly
@@ -306,12 +306,12 @@
     </p>
 
     <p>
-      Does that mean,' I said in some bewilderment, 'we must eat again of the
+      'Does that mean,' I said in some bewilderment, 'we must eat again of the
       tree of knowledge in order to return to the state of innocence?'
     </p>
 
     <p>
-      'Of course, he said, 'but that's the final chapter in the history of the
+      'Of course,' he said, 'but that's the final chapter in the history of the
       world.'
     </p>
 
