@@ -8,7 +8,7 @@
   <ul>
     <li><a href="/data-and-reality.pdf">Data and Reality</a> [PDF]</li>
     <li><a href="/junk-art-66-signs-of-neon.pdf">Junk Art: 66 Signs of Neon</a> [PDF]</li>
-    <li><a href="/kleist-marionette.pdf">On the Marionette Theater</a> [PDF]</li>
+    <li><a href="/archive/on-the-marionette-theatre">On the Marionette Theatre</a> [HTML]</li>
     <li><a href="/mallarme-dance.pdf">The Dancer: Mallarmé</a> [PDF]</li>
     <li><a href="/conscious-purpose-gall.pdf">How to Use Conscious Purpose Without Wrecking Everything</a> [PDF]</li>
     <li><a href="/somatic-marker-hypothesis.pdf">Somatic Marker Hypothesis</a> [PDF]</li>

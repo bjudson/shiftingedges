@@ -27,6 +27,11 @@
     text-decoration: underline;
   }
 
+  :global(.archive-content .note) {
+    font-size: 0.85em;
+    margin-top: 1rem;
+  }
+
   :global(.archive-content .back-link) {
     margin-top: 3rem;
     padding-top: 2rem;

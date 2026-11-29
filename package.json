@@ -11,7 +11,9 @@
     "test": "vitest",
     "lint": "prettier --check . && eslint .",
     "format": "prettier --write .",
-    "poems:analyze": "node ./src/script/poem-paths.js"
+    "poems:analyze": "node ./src/script/poem-paths.js",
+    "ocr": "swift ./src/script/ocr.swift",
+    "archive:page": "node ./src/script/archive-page.js"
   },
   "devDependencies": {
     "@sveltejs/adapter-auto": "^3.0.0",
