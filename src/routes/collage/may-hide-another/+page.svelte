@@ -20,6 +20,7 @@
       <enhanced:img alt="Black and white photograph of a concrete cast of the interior of a three-story row house, 
         standing alone in a grassy park beside a street, with bare trees and tower blocks in the distance." src="$lib/img/whiteread-house.webp">
     </a>
+    <figcaption>House</figcaption>
   </figure>
 
   <p>
