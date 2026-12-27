@@ -23,6 +23,7 @@
     "cloud-dump",
     "verge-of-a-leap",
     "the-paper-wall",
+    "heavier-than-rocks",
     "scenes-of-learning",
     "peace-like-a-river",
     "levels-of-experience",
