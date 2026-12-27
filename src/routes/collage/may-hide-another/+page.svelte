@@ -25,7 +25,7 @@
 
   <p>
     One idea <a
-      href="https://www.poetryfoundation.org/poems/57327/one-train-may-hide-another"
+      href="/archive/one-train-may-hide-another"
       >may hide another</a
     >: Life is simple<br />
     Hide Life is incredibly complex, as in the prose of Gertrude Stein<br />

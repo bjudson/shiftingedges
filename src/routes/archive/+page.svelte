@@ -16,6 +16,7 @@
     <li><a href="/archive/the-visitor">The Visitor</a> [HTML]</li>
     <li><a href="/archive/kind-valentine">Kind Valentine</a> [HTML]</li>
     <li><a href="/archive/landscape">Landscape</a> [HTML]</li>
+    <li><a href="/archive/one-train-may-hide-another">One Train May Hide Another</a> [HTML]</li>
   </ul>
 </section>
 
