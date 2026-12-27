@@ -3,21 +3,22 @@
   import Section from "../Section.svelte";
 
 
-  import nodrugsallowed from "$lib/img/no-drugs-allowed.jpg";
+  import whitereadhouse from "$lib/img/whiteread-house.webp";
 
   const title = "may hide another";
   const description =
     "One evening may hide another, one shadow, a nest of shadows.";
 </script>
 
-<CollageMeta {title} {description} imgSrc={nodrugsallowed} />
+<CollageMeta {title} {description} imgSrc={whitereadhouse} />
 
 <Section>
   <figure>
-    <a href="https://www.instagram.com/p/BDZXfF_IODx/">
-      <enhanced:img alt="Photograph take inside a bar. On the wall a dry erase board with a drink menu 
-        offers beer, wine, shots, etc. Through the door, a cinder block wall painted blue is visible, with the hand-painted 
-        words NO DRUGS ALLOWED." src="$lib/img/no-drugs-allowed.jpg">
+    <a
+      href="https://gagosian.com/quarterly/2017/11/03/solid-recollections-rachel-whiteread/"
+    >
+      <enhanced:img alt="Black and white photograph of a concrete cast of the interior of a three-story row house, 
+        standing alone in a grassy park beside a street, with bare trees and tower blocks in the distance." src="$lib/img/whiteread-house.webp">
     </a>
   </figure>
 
